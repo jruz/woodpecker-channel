@@ -28,17 +28,20 @@
 
 - Use `justfile` and `.just/` recipes for development tasks.
 - Run Cargo commands through `sandbox`.
-- Run `just check`, `just test`, and `slop-detector` after changes.
+- `just check` must pass after changes.
+- `just test` must pass after changes.
+- `slop-detector` must pass after changes.
 
 ## Configuration tools
 
-- Run `just tools::check` after configuration changes.
-- Run `just tools::fix` to format configuration.
-- `.tools/` provides its own Nix shell through `.just/tools.justfile`.
-- Keep these checks separate from `just check` and CI.
+- `just tools::check` must pass after configuration changes.
+- `just tools::fix` formats configuration.
+- `.tools/` provides its own Nix shell through `.just/tools.just`.
+- `just check` excludes configuration checks.
+- Keep configuration checks outside CI.
 
 ## Release
 
-- `just release bump <version>` updates Cargo manifests and commits the version bump.
-- Push the bump to `main`; CI handles tagging and publishing.
+- `just release bump patch|minor|major` starts a manual Woodpecker release from `main`.
+- CI updates the version and publishes the release.
 - `just release delete <tag>` deletes a published release and its tag.
