@@ -1,5 +1,5 @@
 {
   "review": ["src/utils/output.rs"],
-  "revision": "30fc179904f8412101773435f65067e35d7a0f47",
+  "revision": "be16bcc2b7e6122f570df5c96b97d1b6eb917117",
   "template": "jruz/template-rs"
 }
