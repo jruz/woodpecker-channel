@@ -18,7 +18,7 @@ rustls = { version = "=0.23.47", default-features = false, features = [
 ] }
 serde = { version = "=1.0.230", features = ["derive"] }
 serde_json = "=1.0.157"
-thiserror = "=2.0.23"
+thiserror = "=2.0.24"
 tokio = { version = "=1.55.0", features = [
   "rt-multi-thread",
   "macros",
@@ -38,7 +38,7 @@ tracing-subscriber = { version = "=0.3.24", default-features = false, features =
 ] }
 
 [build-dependencies]
-thiserror = "=2.0.23"
+thiserror = "=2.0.24"
 
 [lints.rust]
 future_incompatible = "forbid"
